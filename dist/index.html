@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/site.css">
   <script src="js/consent.js" defer></script>
   <script src="js/motion.js" defer></script>
+  <script src="js/lead-modal.js" defer></script>
 </head>
 <body>
   <div class="opening-intro" hidden>
@@ -53,17 +54,7 @@
             <p>Diseñamos y desarrollamos webs a medida para marcas que cuidan su imagen. Trabajamos la tipografía, la fotografía y el movimiento para llevar su carácter a la pantalla.</p>
             <a href="proyectos.html">Explorar proyectos</a>
           </div>
-          <details class="project-launcher">
-            <summary>
-              <span><strong>Quiero una web</strong><small>Elige por dónde empezar</small></span>
-              <span class="launch-switch" aria-hidden="true"></span>
-            </summary>
-            <div class="launch-options">
-              <a href="servicios.html#diseno-web"><strong>Quiero mi primera web</strong><small>Diseño y desarrollo desde cero</small></a>
-              <a href="servicios.html#rediseno"><strong>Quiero renovar mi web</strong><small>Rediseño de una web existente</small></a>
-              <a href="#diagnostico">Ver las cinco etapas del proyecto</a>
-            </div>
-          </details>
+          <a class="hero-cta" href="#contacto"><span>Contáctanos</span><span class="hero-cta-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -78,7 +69,12 @@
         <div class="project-grid">
           <article class="project-tile tile-featured" data-reveal>
             <a class="tile-link" href="exotics.html" aria-label="Ver proyecto Exotics Collections">
-              <div class="tile-visual visual-exotics">
+              <div class="safari-bar" aria-hidden="true">
+                <span class="safari-dots"><span></span><span></span><span></span></span>
+                <span class="safari-url">Exotics Collections</span>
+                <span class="safari-tab"></span>
+              </div>
+              <div class="tile-visual">
                 <img class="project-capture" src="assets/images/exotics/hero-real.jpg" alt="" width="1265" height="720" loading="lazy" decoding="async">
               </div>
               <div class="tile-caption">
@@ -89,7 +85,12 @@
           </article>
           <article class="project-tile tile-compact" data-reveal>
             <a class="tile-link" href="grobe.html" aria-label="Ver proyecto John’s Grobe">
-              <div class="tile-visual visual-grobe">
+              <div class="safari-bar" aria-hidden="true">
+                <span class="safari-dots"><span></span><span></span><span></span></span>
+                <span class="safari-url">John’s Grobe</span>
+                <span class="safari-tab"></span>
+              </div>
+              <div class="tile-visual">
                 <img class="project-capture" src="assets/images/grobe/hero-real.jpg" alt="" width="1425" height="810" loading="lazy" decoding="async">
               </div>
               <div class="tile-caption">
@@ -98,9 +99,14 @@
               </div>
             </a>
           </article>
-          <article class="project-tile tile-compact" data-reveal>
+          <article class="project-tile tile-compact tile-third" data-reveal>
             <a class="tile-link" href="cedeno.html" aria-label="Ver proyecto Clínica Cedeño">
-              <div class="tile-visual visual-cedeno">
+              <div class="safari-bar" aria-hidden="true">
+                <span class="safari-dots"><span></span><span></span><span></span></span>
+                <span class="safari-url">clinicacedeno.com</span>
+                <span class="safari-tab"></span>
+              </div>
+              <div class="tile-visual">
                 <img class="project-capture" src="assets/images/cedeno/hero-real.jpg" alt="" width="1272" height="720" loading="lazy" decoding="async">
               </div>
               <div class="tile-caption">

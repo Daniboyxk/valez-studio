@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/site.css">
   <script src="js/consent.js" defer></script>
   <script src="js/motion.js" defer></script>
+  <script src="js/lead-modal.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -29,50 +30,86 @@
         <a href="#diseno-web">Diseño web</a><a href="#seo">SEO</a><a href="#tiendas">Tiendas online</a><a href="#mantenimiento">Mantenimiento</a>
       </nav>
     </header>
-    <div class="service-details">
-      <section id="diseno-web" class="service-detail" aria-labelledby="web-nombre" data-reveal="left">
-        <div class="service-copy">
-          <h2 id="web-nombre">Diseño y desarrollo web</h2>
-          <p>Para lanzar tu primera web: definimos qué necesitas contar, ordenamos las páginas y diseñamos un recorrido claro hasta el contacto o la compra.</p>
-          <ul><li>Estructura, diseño visual y desarrollo a medida.</li><li>Diseño adaptable a móvil y escritorio.</li><li>Pruebas, rendimiento básico y puesta en marcha.</li></ul>
-          <div class="service-related" id="rediseno"><h3>Si ya tienes una web</h3><p>Revisamos la navegación, el contenido y qué conviene conservar. A partir de ahí planteamos el rediseño y preparamos el cambio de la web actual a la nueva.</p></div>
+    <div class="services-stage" data-services-stage>
+      <div class="service-details">
+        <section id="diseno-web" class="service-detail" data-service-step="0" data-service-title="Diseño web" aria-labelledby="web-nombre" data-reveal="left">
+          <div class="service-copy">
+            <span class="service-step-tag" aria-hidden="true">01</span>
+            <h2 id="web-nombre">Diseño y desarrollo web</h2>
+            <p>Para lanzar tu primera web: definimos qué necesitas contar, ordenamos las páginas y diseñamos un recorrido claro hasta el contacto o la compra.</p>
+            <ul><li>Estructura, diseño visual y desarrollo a medida.</li><li>Diseño adaptable a móvil y escritorio.</li><li>Pruebas, rendimiento básico y puesta en marcha.</li></ul>
+            <div class="service-related" id="rediseno"><h3>Si ya tienes una web</h3><p>Revisamos la navegación, el contenido y qué conviene conservar. A partir de ahí planteamos el rediseño y preparamos el cambio de la web actual a la nueva.</p></div>
+          </div>
+          <figure class="service-sketch sketch-web" aria-hidden="true">
+            <div class="sketch-frame"><span class="sketch-bar"></span><span class="sketch-web-photo"></span><span class="sketch-web-copy"></span></div>
+            <span class="sketch-phone"></span>
+          </figure>
+        </section>
+        <section id="seo" class="service-detail" data-service-step="1" data-service-title="SEO técnico" aria-labelledby="seo-nombre" data-reveal="right">
+          <div class="service-copy">
+            <span class="service-step-tag" aria-hidden="true">02</span>
+            <h2 id="seo-nombre">SEO técnico y local</h2>
+            <p>Para entender qué dificulta que te encuentren y mejorar esa base con acciones concretas.</p>
+            <ul><li>Revisión de rastreo, indexación y estructura.</li><li>Temas, metadatos y contenido de páginas clave.</li><li>Visibilidad en búsquedas y fichas locales, según el negocio.</li></ul>
+          </div>
+          <figure class="service-sketch sketch-seo" aria-hidden="true">
+            <div class="sketch-frame"><span class="sketch-search"></span><span class="sketch-result"></span><span class="sketch-result"></span><span class="sketch-result"></span></div>
+            <span class="sketch-lens"></span>
+          </figure>
+        </section>
+        <section id="tiendas" class="service-detail" data-service-step="2" data-service-title="Tiendas online" aria-labelledby="tiendas-nombre" data-reveal="left">
+          <div class="service-copy">
+            <span class="service-step-tag" aria-hidden="true">03</span>
+            <h2 id="tiendas-nombre">Tiendas online</h2>
+            <p>Para vender online con un catálogo claro y un recorrido de compra fácil de seguir.</p>
+            <ul><li>Organización del catálogo, filtros y fichas de producto.</li><li>Configuración de pagos y envíos según la plataforma.</li><li>Pruebas del proceso de compra antes de lanzar.</li></ul>
+          </div>
+          <figure class="service-sketch sketch-shop" aria-hidden="true">
+            <div class="sketch-frame"><span class="sketch-bar"></span><div class="sketch-products"><span></span><span></span><span></span></div></div>
+          </figure>
+        </section>
+        <section id="mantenimiento" class="service-detail" data-service-step="3" data-service-title="Mantenimiento" aria-labelledby="mantenimiento-nombre" data-reveal="right">
+          <div class="service-copy">
+            <span class="service-step-tag" aria-hidden="true">04</span>
+            <h2 id="mantenimiento-nombre">Mantenimiento web</h2>
+            <p>Para mantener la web actualizada y resolver pequeños cambios con el sitio en marcha.</p>
+            <ul><li>Actualizaciones y copias según la plataforma.</li><li>Revisión de enlaces, formularios y errores visibles.</li><li>Ajustes de contenido y soporte acordado.</li></ul>
+          </div>
+          <figure class="service-sketch sketch-maintenance" aria-hidden="true">
+            <div class="sketch-frame"><span class="sketch-bar"></span><div class="sketch-checklist"><span></span><span></span><span></span></div></div>
+          </figure>
+        </section>
+      </div>
+      <aside class="service-stage-viewer" aria-hidden="true" hidden>
+        <div class="stage-header">
+          <span class="stage-label">Diseño web</span>
+          <span class="stage-count">01 / 04</span>
         </div>
-        <figure class="service-sketch sketch-web" aria-hidden="true">
-          <div class="sketch-frame"><span class="sketch-bar"></span><span class="sketch-web-photo"></span><span class="sketch-web-copy"></span></div>
-          <span class="sketch-phone"></span>
-        </figure>
-      </section>
-      <section id="seo" class="service-detail" aria-labelledby="seo-nombre" data-reveal="right">
-        <div class="service-copy">
-          <h2 id="seo-nombre">SEO técnico y local</h2>
-          <p>Para entender qué dificulta que te encuentren y mejorar esa base con acciones concretas.</p>
-          <ul><li>Revisión de rastreo, indexación y estructura.</li><li>Temas, metadatos y contenido de páginas clave.</li><li>Visibilidad en búsquedas y fichas locales, según el negocio.</li></ul>
+        <div class="stage-canvas">
+          <span class="stage-numeral">01</span>
+          <div class="stage-blueprint" data-step="0">
+            <div class="bp-frame">
+              <span class="bp-bar"></span>
+              <span class="bp-web-media"></span>
+              <span class="bp-web-lines"></span>
+              <div class="bp-seo-bars"><span></span><span></span><span></span></div>
+              <div class="bp-products"><span></span><span></span><span></span></div>
+              <div class="bp-checks"><span></span><span></span><span></span></div>
+            </div>
+            <span class="bp-phone"></span>
+            <span class="bp-lens"></span>
+          </div>
         </div>
-        <figure class="service-sketch sketch-seo" aria-hidden="true">
-          <div class="sketch-frame"><span class="sketch-search"></span><span class="sketch-result"></span><span class="sketch-result"></span><span class="sketch-result"></span></div>
-          <span class="sketch-lens"></span>
-        </figure>
-      </section>
-      <section id="tiendas" class="service-detail" aria-labelledby="tiendas-nombre" data-reveal="left">
-        <div class="service-copy">
-          <h2 id="tiendas-nombre">Tiendas online</h2>
-          <p>Para vender online con un catálogo claro y un recorrido de compra fácil de seguir.</p>
-          <ul><li>Organización del catálogo, filtros y fichas de producto.</li><li>Configuración de pagos y envíos según la plataforma.</li><li>Pruebas del proceso de compra antes de lanzar.</li></ul>
+        <div class="stage-footer">
+          <div class="stage-dots">
+            <span data-stage-dot="0" data-current>01</span>
+            <span data-stage-dot="1">02</span>
+            <span data-stage-dot="2">03</span>
+            <span data-stage-dot="3">04</span>
+          </div>
+          <div class="stage-track"><span class="stage-progress"></span></div>
         </div>
-        <figure class="service-sketch sketch-shop" aria-hidden="true">
-          <div class="sketch-frame"><span class="sketch-bar"></span><div class="sketch-products"><span></span><span></span><span></span></div></div>
-        </figure>
-      </section>
-      <section id="mantenimiento" class="service-detail" aria-labelledby="mantenimiento-nombre" data-reveal="right">
-        <div class="service-copy">
-          <h2 id="mantenimiento-nombre">Mantenimiento web</h2>
-          <p>Para mantener la web actualizada y resolver pequeños cambios con el sitio en marcha.</p>
-          <ul><li>Actualizaciones y copias según la plataforma.</li><li>Revisión de enlaces, formularios y errores visibles.</li><li>Ajustes de contenido y soporte acordado.</li></ul>
-        </div>
-        <figure class="service-sketch sketch-maintenance" aria-hidden="true">
-          <div class="sketch-frame"><span class="sketch-bar"></span><div class="sketch-checklist"><span></span><span></span><span></span></div></div>
-        </figure>
-      </section>
+      </aside>
     </div>
     <nav class="case-nav" aria-label="Volver a la portada">
       <a href="proyectos.html">Ver proyectos</a>

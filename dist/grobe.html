@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/site.css">
   <script src="js/consent.js" defer></script>
   <script src="js/motion.js" defer></script>
+  <script src="js/lead-modal.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -26,9 +27,17 @@
       <h1>John’s <span>Grobe.</span></h1>
       <p>Fotografía cercana, rojo intenso y una escena de bienvenida que avanza con el scroll. Una forma de trasladar a la web el ambiente del restaurante y abrir paso a su carta.</p>
     </div>
-    <figure class="case-photo">
-      <img src="assets/images/grobe/hero-real.jpg" alt="Portada de John’s Grobe con su menú, una hamburguesa y los accesos a la carta y a reservas" width="1425" height="810" fetchpriority="high">
-      <figcaption>Portada original de John’s Grobe.</figcaption>
+    <figure class="case-photo case-photo-responsive">
+      <div class="portfolio-stage">
+        <div class="portfolio-window">
+          <div class="safari-bar safari-bar-dark" aria-hidden="true"><span class="safari-dots"><span></span><span></span><span></span></span><span class="safari-url">John’s Grobe</span><span class="safari-tab"></span></div>
+          <img src="assets/images/grobe/hero-real.jpg" alt="Portada de John’s Grobe con su menú, una hamburguesa y los accesos a la carta y a reservas" width="1425" height="810" fetchpriority="high">
+        </div>
+        <div class="phone-mockup">
+          <img src="assets/images/grobe/mobile-real.jpg" alt="Versión móvil de John’s Grobe con la carta y reservas" width="470" height="920" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <figcaption>Portada original de John’s Grobe en escritorio y móvil.</figcaption>
     </figure>
     <div class="case-story">
       <section><h2>Una primera impresión con sabor</h2><p>El reto era trasladar al navegador algo del ambiente de la barra y el puerto. La fotografía ocupa la portada y acompaña al texto en catalán. El rojo de la marca destaca las acciones principales que el visitante puede tomar.</p></section>
