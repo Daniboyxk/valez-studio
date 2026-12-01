@@ -1,0 +1,11 @@
+{
+  "name": "valez-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Portfolio de Vález Studio",
+  "scripts": {
+    "dev": "node scripts/preview.mjs",
+    "check": "node --check dist/js/intro.js && node --check dist/js/consent.js && node --check dist/js/motion.js && node --check scripts/preview.mjs"
+  },
+  "type": "module"
+}

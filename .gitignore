@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.zip
+*.tar.gz
+*.log
+/drafts/
+/references/
+/.agents/
+/.openai/
+/AGENTS.md
+/docs/
+
