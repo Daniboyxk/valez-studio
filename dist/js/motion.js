@@ -74,6 +74,32 @@
     mobileLayout.addEventListener("change", () => setMenu(false));
   }
 
+  if (hero) {
+    const heroArt = hero.querySelector(".hero-art");
+    const resetHeroLight = () => {
+      hero.style.removeProperty("--hero-tilt-x");
+      hero.style.removeProperty("--hero-tilt-y");
+      hero.style.removeProperty("--hero-glow-alpha");
+    };
+    hero.addEventListener("pointermove", event => {
+      if (reducedMotion.matches || mobileLayout.matches || event.pointerType === "touch") return;
+      const bounds = hero.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / Math.max(1, bounds.width);
+      const y = (event.clientY - bounds.top) / Math.max(1, bounds.height);
+      hero.style.setProperty("--hero-tilt-x", `${((0.5 - x) * 14).toFixed(2)}px`);
+      hero.style.setProperty("--hero-tilt-y", `${((0.5 - y) * 10).toFixed(2)}px`);
+      if (heroArt) {
+        const artBounds = heroArt.getBoundingClientRect();
+        const gx = ((event.clientX - artBounds.left) / Math.max(1, artBounds.width)) * 100;
+        const gy = ((event.clientY - artBounds.top) / Math.max(1, artBounds.height)) * 100;
+        hero.style.setProperty("--hero-glow-x", `${gx.toFixed(1)}%`);
+        hero.style.setProperty("--hero-glow-y", `${gy.toFixed(1)}%`);
+        hero.style.setProperty("--hero-glow-alpha", "1");
+      }
+    });
+    hero.addEventListener("pointerleave", resetHeroLight);
+  }
+
   for (const card of offerCards) {
     card.addEventListener("pointermove", event => {
       if (reducedMotion.matches || event.pointerType === "touch") return;
@@ -201,6 +227,9 @@
       hero.style.removeProperty("--hero-progress");
       hero.style.removeProperty("--hero-copy-y");
       hero.style.removeProperty("--hero-fade");
+      hero.style.removeProperty("--hero-tilt-x");
+      hero.style.removeProperty("--hero-tilt-y");
+      hero.style.removeProperty("--hero-glow-alpha");
       return;
     }
     const { top, height, bottom } = hero.getBoundingClientRect();
